@@ -1,8 +1,8 @@
 ## Olá, sou o Andrey Ferreira Pichuti
 
 
-- 🔭 Atualmente estou em busca da minha primeira experiência
-- 🌱 Estou estudando Python (Framework Flask)
+- 🔭 Atualmente estou buscando minha primeira experiência. Quero iniciar minha carreira na área de dados.
+- 🌱 Estudando SQL no momento
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Andrey-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
